@@ -1,13 +1,13 @@
 #Endpoint Available
 
 
-Endpoint [Obtain Token](https://bitbucket.org/cevs/admingooglecloud/wiki/Obtain%20Token)
+Endpoint [Obtain Token](https://github.com/cevs89/admingooglecloud-instance/wiki/Obtain-Token)
 
-Endpoint [Service](https://bitbucket.org/cevs/admingooglecloud/wiki/Service)
+Endpoint [Service](https://github.com/cevs89/admingooglecloud-instance/wiki/Service)
 
-Endpoint [Start and Stop Service](https://bitbucket.org/cevs/admingooglecloud/wiki/Start,%20Stop%20Service)
+Endpoint [Start and Stop Service](https://github.com/cevs89/admingooglecloud-instance/wiki/Start,-Stop-Service)
 
-Endpoint [List Instance](https://bitbucket.org/cevs/admingooglecloud/wiki/List%20Instance)
+Endpoint [List Instance](https://github.com/cevs89/admingooglecloud-instance/wiki/List-Instance)
 
 ***
 ***
